@@ -1,0 +1,14 @@
+/*
+ * Define application theme
+ *
+ * See the documentation for details:
+ * https://docs.webforj.com/docs/styling/overview
+ */
+
+/* :root {
+  --dwc-color-primary-seed: #008060;
+} */
+
+dwc-window-center {
+    overflow: auto;
+}

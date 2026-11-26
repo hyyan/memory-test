@@ -1,0 +1,37 @@
+
+==================================================================
+ RESULT: webforj, 5000 components, one browser session
+==================================================================
+ Server memory held by the page :   29.8 MB
+ Per component                  :   6243 bytes
+
+ WHERE IT IS (bytes per component, by the class of the object)
+   BBj classes                       :   1617
+   webforJ classes                   :    285
+   Java maps, lists, strings, other  :   4400
+   (the Java objects are owned by the classes above; the heap dump shows by which)
+
+ Per component = bytes and number of objects for ONE component.
+
+ webforJ CLASSES
+   bytes   count   class
+     116    0.50   com.webforj.component.field.TextField
+      88    0.50   com.webforj.component.button.Button
+      32    1.00   com.webforj.component.SlotAssigner
+      32    1.00   com.webforj.component.DwcFocusableMixin
+      16    1.00   com.webforj.component.SlotRegistry
+
+ JAVA CLASSES
+   bytes   count   class
+     730   18.26   java.util.LinkedHashMap$Entry
+     644   10.05   java.util.LinkedHashMap
+     561    6.05   [Ljava.util.HashMap$Node;
+     436   13.61   java.util.HashMap$Node
+     428    3.27   [Ljava.lang.Object;
+     242    5.04   java.util.HashMap
+     188    4.03   [B
+     100    2.50   java.util.WeakHashMap$Entry
+      99    3.09   java.lang.ref.WeakReference
+      96    4.01   java.util.LinkedHashMap$LinkedEntrySet
+      96    4.00   java.lang.String
+      88    5.47   java.lang.Integer

@@ -1,0 +1,46 @@
+
+==================================================================
+ RESULT: product-x, 5000 components, one browser session
+==================================================================
+ Server memory held by the page :   13.2 MB
+ Per component                  :   2762 bytes
+
+ WHERE IT IS (bytes per component, by the class of the object)
+   Framework classes                 :    977
+   Java maps, lists, strings, other  :   1786
+   (the Java objects are owned by the classes above; the heap dump shows by which)
+
+ Per component = bytes and number of objects for ONE component.
+
+ FRAMEWORK CLASSES
+   bytes   count   class
+      84    1.50   com.vaadin.flow.internal.StateNode
+      72    1.50   [Lcom.vaadin.flow.internal.nodefeature.NodeFeature;
+      56    1.00   com.vaadin.flow.internal.nodefeature.ElementListenerMap$DomEventListenerWrapper
+      48    2.00   com.vaadin.flow.internal.nodefeature.NodeMap$SingleValue
+      36    1.50   com.vaadin.flow.shared.Registration$1
+      36    1.50   com.vaadin.flow.internal.nodefeature.ComponentMapping
+      36    1.50   com.vaadin.flow.dom.Element
+      36    1.50   com.vaadin.flow.component.ComponentEventBus$ListenerWrapper
+      36    1.50   com.vaadin.flow.component.ComponentEventBus$$Lambda/0x00000080025c6608
+      36    0.50   com.vaadin.flow.component.textfield.TextField
+      32    1.00   com.vaadin.flow.internal.nodefeature.ElementListenerMap
+      32    1.00   com.vaadin.flow.internal.nodefeature.ClientCallableHandlers
+      24    1.00   tools.jackson.databind.node.ObjectNode
+      24    1.00   com.vaadin.flow.internal.nodefeature.ElementData
+      24    1.00   com.vaadin.flow.internal.ConstantPoolKey
+
+ JAVA CLASSES
+   bytes   count   class
+     341   10.66   java.util.HashMap$Node
+     244    3.39   [B
+     222    5.54   java.util.LinkedHashMap$Entry
+     197    3.54   [Ljava.util.HashMap$Node;
+     111    4.14   [Ljava.lang.Object;
+      98    2.04   java.util.HashMap
+      97    4.05   java.util.ArrayList
+      80    3.34   java.lang.String
+      65    1.02   java.util.LinkedHashMap
+      61    0.01   [C
+      40    1.00   java.util.Collections$SingletonMap
+      24    1.48   java.lang.Integer
